@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> STUDENT FORM</title>
+</head>
+<body>
+    <h1>STUDENT FORM INFORMATION</h1>
+    <form action="#" method="post">
+<fieldset><legend><b>STUDENT DETAILS</b></legend>
+<label for="fullname">Fullname:</label>
+<input type="text" id="fullname" name="fullname" required placeholder="Enter your fullname"><br>
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" required placeholder="Enter your email">
+</fieldset>
+<fieldset><legend><b>PERSONAL INFORMATION</b></legend>
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" ><br>
+<label for="birthday">Date of Birth:</label>
+<input type="date" id="birthday" name="birthday"><br>
+<p>Gender:</p>
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+<input type="radio" id="other" name="gender" value="other">
+<label for="other">Other</label>
+</fieldset>
+<fieldset><legend><b>COURSE</b></legend>
+<label for="course">Course:</label>     
+<select id="course" name="course">
+<option value="">Select your course</option>
+<option value="HTML">HTML</option>
+<option value="CSS">CSS</option>
+<option value="JavaScript">JavaScript</option>
+</select>
+</fieldset>
+<fieldset><legend><b>ADDITIONAL INFORMATION</b></legend>
+<p>Interest:</p>
+<input type="checkbox" id="webdev" name="interest" value="webdev">
+<label for="webdev">Web Development</label>
+<input type="checkbox" id="reading" name="interest" value="reading">
+<label for="reading">Reading</label>
+<input type="checkbox" id="sports" name="interest" value="sports">
+<label for="sports">Sports</label>
+<input type="checkbox" id="writing" name="interest" value="writing">
+<label for="writing">Writing</label>
+
+<p> Message Box:</p>
+<textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message"></textarea>
+</fieldset><hr>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
