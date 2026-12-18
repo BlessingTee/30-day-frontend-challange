@@ -1,0 +1,38 @@
+#title{
+    color: red;
+}
+h1{
+    color: blue;
+}
+.heading{
+    color: green;
+}
+
+.heading{
+    color: purple ;
+}
+.heading{
+    color: brown;
+}
+body{
+    color: darkslategray;
+    font-family:Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    border: 2px solid black;
+}
+.box{
+    padding: 20px;
+    margin: 20px;
+    background-color: lightyellow;
+}
+
+/* specificity score 
+h1= 0,0,0,1
+.heading= 0,0,1,0
+#title= 0,1,0,0
+body= 0,0,0,1
+.box= 0,0,1,0
+*/
+
+
