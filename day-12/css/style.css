@@ -1,0 +1,80 @@
+/* CSS styles for the CV website */
+body{
+    background-color: var(--light-background);
+    font-family: "poppins",sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--dark-text);
+} 
+
+h1, h2, h3 {
+color: var(--main-color);
+font-family: "Playfair Display", serif;
+}
+
+.card{
+    background-color: var(--white);
+}
+
+figure img{
+display: block;
+margin: 0 auto;
+}
+
+#main-title{
+    text-transform: capitalize;
+    color: rgb(196, 154, 69);
+    letter-spacing: 2px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+nav a{
+    text-decoration: underline;
+    color: var(--accent-color);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h1{
+    color: var(--main-color);
+     font-size: 2rem;
+     font-weight: 600;
+     text-align: center;
+}
+
+p{
+    color: var(--dark-text);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+a{
+    color: var(--accent-color);
+}
+
+:root {
+    --main-color: #17324D;
+    --accent-color: #C49A45;
+    --dark-text: #222222;
+    --light-background: #F7F5F0;
+    --white: #FFFFFF;
+}
+
+#goals{
+    background-color: var(--white);
+}
+header{
+background-image: url("../images/hero.jpg");
+background-size: cover;
+background-position: center;
+text-align: center;
+padding: 3rem;
+}
+header p{
+    color: var(--white);
+}
+#skills, #goals, #audio{
+    background-color: var(--white);
+}
